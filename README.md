@@ -2,15 +2,15 @@
 A simple and responsive quote generator built with HTML, CSS, and JavaScript that displays random inspirational quotes. Features include voice reading, auto-refresh, social sharing, and animated backgrounds.
 
 🌟 Features
-Display random inspirational quotes from a preloaded list
-New Quote button to fetch a new quote
-Voice toggle 🔊 to read quotes aloud
-Auto mode ⏳ to automatically refresh quotes
-Copy 📋 quotes to clipboard
-Tweet 🐦 quotes directly to Twitter
-Animated gradient background 🌈
-Glassmorphism quote box ✨
-Optional particle background for a dynamic look
+Display random inspirational quotes from a preloaded list,
+New Quote button to fetch a new quote,
+Voice toggle 🔊 to read quotes aloud,
+Auto mode ⏳ to automatically refresh quotes,
+Copy 📋 quotes to clipboard,
+Tweet 🐦 quotes directly to Twitter,
+Animated gradient background 🌈,
+Glassmorphism quote box ✨,
+Optional particle background for a dynamic look.
 
 🖼️ Screenshot
 <img width="1664" height="890" alt="Screenshot 2025-08-14 204240" src="https://github.com/user-attachments/assets/cec96107-4e91-4f41-8261-ec1a560f3a5f" />
